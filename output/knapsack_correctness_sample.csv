@@ -1,0 +1,5 @@
+experiment_type,algorithm,n,capacity,total_weight,total_value,selected_count,time_ms,estimated_space_bytes,status,remark,selected_items
+sample,brute_force,5,10,8,15.00,3,0.000,360,success,exact_exhaustive_search_O_2_power_n,1;2;5
+sample,dynamic_programming,5,10,8,15.00,3,0.000,594,success,exact_dp_2d_choice_table_with_path,1;2;5
+sample,greedy,5,10,8,15.00,3,0.000,120,success,approximate_for_0_1_knapsack_not_always_optimal,1;2;5
+sample,backtracking,5,10,8,15.00,3,0.000,480,success,pruned_dfs_with_fractional_upper_bound,1;2;5

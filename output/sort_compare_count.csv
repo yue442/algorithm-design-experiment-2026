@@ -1,0 +1,8 @@
+n,bubble_compare,merge_compare,quick_compare,bubble_remark,merge_remark,quick_remark
+10,45,23,35,success,success,success
+100,4950,541,671,success,success,success
+1000,499500,8735,11525,success,success,success
+2000,1999000,19415,23787,success,success,success
+5000,12497500,55230,67297,success,success,success
+10000,49995000,120354,146043,success,success,success
+100000,4999950000,1536584,1955999,theoretical_count_bubble_skipped_due_to_O_n2,success,success
